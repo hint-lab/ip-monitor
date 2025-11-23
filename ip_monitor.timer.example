@@ -1,0 +1,12 @@
+[Unit]
+Description=IP Monitor Timer - Run every 20 minutes
+Requires=ip_monitor.service
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=20min
+AccuracySec=1min
+
+[Install]
+WantedBy=timers.target
+

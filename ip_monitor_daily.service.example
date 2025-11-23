@@ -1,0 +1,12 @@
+[Unit]
+Description=IP Monitor Daily Report Service - Daily status report at 10 PM
+After=network.target
+
+[Service]
+Type=oneshot
+User=your-user-name
+WorkingDirectory=/home/your-user-name/ip-monitor
+ExecStart=/bin/bash /home/your-user-name/ip-monitor/ip_monitor.sh --daily-report
+StandardOutput=journal
+StandardError=journal
+

@@ -1,0 +1,12 @@
+[Unit]
+Description=IP Monitor Daily Report Timer - Run at 10 PM every day
+Requires=ip_monitor_daily.service
+
+[Timer]
+OnCalendar=*-*-* 22:00:00
+Persistent=true
+AccuracySec=1min
+
+[Install]
+WantedBy=timers.target
+
