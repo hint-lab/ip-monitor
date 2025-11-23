@@ -1,0 +1,24 @@
+# IP记录文件
+.current_ip
+.last_report_date
+
+# 配置文件（包含敏感信息）
+.ip_monitor_config
+ip_monitor.service
+ip_monitor.timer
+ip_monitor_daily.service
+ip_monitor_daily.timer
+
+# 日志文件
+*.log
+ip_monitor.log
+
+# 临时文件
+*.tmp
+*.swp
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
